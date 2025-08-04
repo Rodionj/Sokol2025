@@ -13,11 +13,14 @@ def aaa(a, b):
     else:
         return a / b
 
+def poov(a, b):
+    return a ** b
+
 def main():
     while input('Чтобы выйти введи q, а чтобы продольжить ENTER: ') != "q":
         a = int(input('Введи число 1: '))
         b = int(input('Введи число 2: '))
-        c = input('Введи знак оператора +, -, *, /: ')
+        c = input('Введи знак оператора +, -, *, /, ^: ')
 
         if c == '+':
             print(summ(a, b))
@@ -27,6 +30,8 @@ def main():
             print(mult(a, b))
         elif c == '/':
             print(aaa(a, b))
+        elif c == '^':
+            print(poov(a, b))
         else:
             print('Введени неправельный знак')
 
